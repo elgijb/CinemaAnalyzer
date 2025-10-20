@@ -1,0 +1,44 @@
+# === Python build and cache ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+
+# === Virtual environments ===
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# === IDE and editor files ===
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# === System files ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Backup and temp files ===
+*.bak
+*.tmp
+*~
+~$*
+
+# === Data and runtime outputs ===
+data/*.json
+!data/.gitkeep
+*.log
+
+# === Jupyter / PyCharm checkpoints ===
+.ipynb_checkpoints/
+__MACOSX/
